@@ -175,3 +175,12 @@ For each modality, a Jupyter notebook must be written that:
 | Dataset Download | kagglehub |
 | Database | SQLite3 |
 | Language | Python 3.13 |
+
+
+<img width="1112" height="753" alt="analyse_page" src="https://github.com/user-attachments/assets/a689d021-0a6a-41fa-8b7d-d0ebf1b4bb5e" />
+
+<img width="1109" height="753" alt="diagnosstic" src="https://github.com/user-attachments/assets/db9491b3-a9e2-43ed-a864-a2dff68b41da" />
+
+
+<img width="1110" height="772" alt="Screenshot From 2026-03-24 10-26-32" src="https://github.com/user-attachments/assets/6d8d3311-3716-40dc-887e-64f49df9b9f2" />
+
